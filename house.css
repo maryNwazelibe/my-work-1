@@ -1,0 +1,67 @@
+.body{
+    background-image: url('./ai-generative-exterior-of-modern-luxury-house-with-garden-and-beautiful-sky-photo.jpg');
+    /* background-image: url('./396967757_1368821537389842_4378350946850428580_n.jpg'); */
+    background-size: cover;
+    background-position:center center;
+    height: 800px;
+    /* height: 500px; */
+    /* width: 700px; */
+
+
+
+}
+.home{
+    padding: 10px;
+    margin: 10px;
+    margin-left:350px;
+}
+.home h3{
+    font-size: 40px;
+    font-weight: bolder;
+    color: rgb(255, 255, 255);
+    margin-top: 50px;
+}
+.home p{
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 100px;
+    color: rgb(255, 255, 255);
+
+}
+.register{
+    margin-left: 400px;
+}
+.btn:hover{
+    background-color: aqua;
+}
+@media screen and (max-width: 760px) {
+    .home{
+        margin-left: 50px;
+        margin: 10px auto;
+    }  
+    .home p{
+        font-size: 15px;
+        font-weight: bold;
+        margin-left: 30px;
+        color: rgb(255, 255, 255);
+    }
+    .home h3{
+        font-size: 20px;
+        font-weight: bolder;
+        color: rgb(255, 255, 255);
+        margin-top: 50px;
+        padding-left: 10px;
+        
+    }
+    .register{
+        margin-left: -10px;
+        font-size: ;
+
+    }
+    .body{
+        height: 930px;
+    }
+
+    @media (min-width: 1199px) {
+    /* desktop design  */
+    }

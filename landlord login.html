@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic & Unique Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #2b1cc8c1 0%, #950ca1 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: rgba(224, 81, 217, 0.8);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 400px;
+    width: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.login-container:hover {
+    transform: translateY(-10px);
+}
+
+.login-content {
+    padding: 30px;
+}
+
+.brand-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1a73e8;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.login-instructions {
+    font-size: 16px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: border 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #1a73e8;
+}
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+    background: #3c116c;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.login-button:hover {
+    background: #005cbf;
+}
+.Register{
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #3c116c;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.Register:hover {
+    background: #005cbf;
+}
+
+
+</style>
+<body>
+    <div class="login-container">
+        <div class="login-content">
+            <h1 class="brand-title">stay safe</h1>
+            <p class="login-instructions">Welcome back! Please login to your account.</p>
+            <form class="login-form" id="loginForm">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="login-button">Login</button>
+                <button type="submit" class="Register">Register here</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+    event.preventDefault();
+    
+    const username = document.getElementById('username').value;
+    const password = document.getElementById('password').value;
+
+    if (username && password) {
+        alert(`Welcome back, ${username}!`);
+    } else {
+        alert('Please fill in both fields.');
+    }
+});
+
+    </script>
+</body>
+</html>
